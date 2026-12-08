@@ -2,6 +2,7 @@
 #profile-update-interval: 1
 #profile-web-page-url: https://decr.zanity.net/key
 #announce: 📶 Обход БС использовать когда глушат мобильный интернет
+#announce: Доступ Приостановлен из-за неоплаты
 vless://54470d5f-7295-435d-956c-f9e36c92f8e4@decr.zanity.net:58724?alpn=h2%2Ch3&authority=&encryption=none&fp=qq&security=tls&serviceName=api-svc&sni=decr.zanity.net&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20%C9%A2%E1%B4%87%CA%80%E1%B4%8D%E1%B4%80%C9%B4%CA%8F%20%E2%96%B6%EF%B8%8E%20%CA%99%E1%B4%87%CA%9F%CA%8F%E1%B4%80%E1%B4%8A
 vless://e584851e-e527-4c03-9839-fa63cd2d8d1c@fincr.zanity.net:42131?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=qq&security=tls&sni=fincr.zanity.net&type=tcp#%E2%96%B6%EF%B8%8E%20%F0%9F%87%AB%F0%9F%87%AE%20%EA%9C%B0%C9%AA%C9%B4%CA%9F%E1%B4%80%C9%B4%E1%B4%85%20%F0%9F%8E%AE%20%C9%AA%C9%A2%CA%80%E1%B4%8F%E1%B4%A0%E1%B4%8F%CA%8F
 vless://b69dca3f-fb52-4e76-af02-40101cec0d2e@creativeboxse.zanity.net:47876?alpn=h2%2Ch3&authority=&encryption=none&fp=qq&security=tls&serviceName=api-svc-main&sni=creativeboxse.zanity.net&type=grpc#%F0%9F%87%B8%F0%9F%87%AA%20%EA%9C%B1%E1%B4%A1%E1%B4%87%E1%B4%85%E1%B4%87%C9%B4%20%E2%96%B6%EF%B8%8E%20%CA%99%E1%B4%87%CA%9F%CA%8F%E1%B4%80%E1%B4%8A
