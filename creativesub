@@ -3,10 +3,11 @@
 #profile-web-page-url: https://decr.zanity.net/key
 #subscription-userinfo:
 #support-url: https://t.me/outlinecreative
-#announce: 📶 Обход БС использовать когда глушат мобильный интернет                   🎄🎅 С наступающим Новым Годом! 🎅🎄
+#announce: 📶 Обход БС использовать когда глушат мобильный интернет                   
+🎄🎅 С наступающим Новым Годом! 🎅🎄
 trojan://845ac23f81e648659c734626019c86a5@nlcr.zanity.net:39732?alpn=h2%2Chttp%2F1.1%2Ch3&fp=qq&security=tls&sni=nlcr.zanity.net&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%C9%B4%E1%B4%87%E1%B4%9B%CA%9C%E1%B4%87%CA%80%CA%9F%E1%B4%80%C9%B4%E1%B4%85s%5E
 hysteria2://4e79fce4d3da4ac1a266aaef2d7106fb@creativeboxse.zanity.net:28368?alpn=h3%2Ch2%2Chttp%2F1.1&fp=firefox&security=tls&sni=creativeboxse.zanity.net#%F0%9F%87%B8%F0%9F%87%AA%20%EA%9C%B1%E1%B4%A1%E1%B4%87%E1%B4%85%E1%B4%87%C9%B4
 vless://282c714d-7b9c-426a-8e04-d69771e983ed@creativeboxse.zanity.net:47876?alpn=h2%2Ch3&authority=&encryption=none&fp=qq&security=tls&serviceName=api-svc-main&sni=creativeboxse.zanity.net&type=grpc#%F0%9F%87%B8%F0%9F%87%AA%20%EA%9C%B1%E1%B4%A1%E1%B4%87%E1%B4%85%E1%B4%87%C9%B4
 vless://61b78482-5eef-4feb-bc26-ebee0167df99@decr.zanity.net:58724?alpn=h2%2Ch3&authority=&encryption=none&fp=qq&security=tls&serviceName=api-svc&sni=decr.zanity.net&type=grpc#%F0%9F%87%A9%F0%9F%87%AA%20%C9%A2%E1%B4%87%CA%80%E1%B4%8D%E1%B4%80%C9%B4%CA%8F%20%E2%96%B6%EF%B8%8E
 hysteria2://def7ef7bd5c44759a699c93f636d22f0@fincr.zanity.net:42849?alpn=h3%2Ch2%2Chttp%2F1.1&fp=firefox&security=tls&sni=fincr.zanity.net#%E2%96%B6%EF%B8%8E%20%F0%9F%87%AB%F0%9F%87%AE%20%EA%9C%B0%C9%AA%C9%B4%CA%9F%E1%B4%80%C9%B4%E1%B4%85%20%F0%9F%A7%A0%20%EA%9C%B0%E1%B4%8F%CA%80%20%E1%B4%AC%E1%B4%B5
-vless://4ec6fe83-e64b-40ce-bae5-01a18b7945fa@cdn1034.whitenw.net:10253?flow=xtls-rprx-vision&encryption=none&security=reality&sni=s3.yandexcloud.net&fp=qq&pbk=i3F_hP7yc9VpcUC2Vn1oAqLyW3hZayGdTybl-VnWdz0&sid=02827ef87f4a23c0&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1%F0%9F%93%B6%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%D0%91%D0%A1%20%7C%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B
+vless://f9bc8924-f000-4c34-bcd0-be4c13cfe9a0@cdn1034.whitenw.net:10253?flow=xtls-rprx-vision&encryption=none&security=reality&sni=s3.yandexcloud.net&fp=qq&pbk=i3F_hP7yc9VpcUC2Vn1oAqLyW3hZayGdTybl-VnWdz0&sid=02827ef87f4a23c0&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1%F0%9F%93%B6%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%D0%91%D0%A1%20%7C%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B
